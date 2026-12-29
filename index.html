@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Простые рецепты, заметки о продуктах и идеи для домашней кухни.">
+  <title>Вкусная среда — рецепты на каждый день</title>
+  <link rel="stylesheet" href="css/style.css"><script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="top-note">ИДЕИ ДЛЯ ДОМАШНЕЙ КУХНИ И НЕ ТОЛЬКО</div>
+  <header class="site-header">
+    <a class="logo" href="index.html"><span class="logo-mark">вс</span><span>вкусная<br>среда</span></a>
+    <nav class="main-nav" aria-label="Главное меню"><a class="active" href="#recipes">Рецепты</a><a href="#ideas">Идеи</a><a href="#tips">Советы</a><a href="#about">О проекте</a></nav>
+    <a class="header-button" href="#newsletter">Получать новости <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy"><p class="eyebrow"><span></span> НЕСЛОЖНО. ВКУСНО. ПО-ДОМАШНЕМУ.</p>
+        <h1>Хорошая еда<br>начинается <em>с простого.</em></h1>
+        <p class="hero-text">Понятные рецепты, сезонные продукты и маленькие идеи, которые делают обычный день немного вкуснее.</p>
+        <a class="primary-button" href="#recipes">Смотреть рецепты <span>→</span></a>
+        <div class="hero-meta"><span>НОВЫЕ ЗАМЕТКИ КАЖДУЮ НЕДЕЛЮ</span><span>№ 014 / ВЕСНА</span></div>
+      </div>
+      <div class="hero-art" role="group" aria-label="Иллюстрация тарелки с пастой, томатами и зеленью">
+        <div class="art-label label-one">СЕЗОННЫЕ<br>ПРОДУКТЫ</div><div class="plate"><i class="pasta pasta-a"></i><i class="pasta pasta-b"></i><i class="tomato tomato-a"></i><i class="tomato tomato-b"></i><i class="leaf leaf-a"></i><i class="leaf leaf-b"></i><i class="leaf leaf-c"></i></div>
+        <div class="art-label label-two">ГОТОВИМ<br>С УДОВОЛЬСТВИЕМ</div><span class="art-number">01</span>
+        <button class="art-detail" id="secret-button" type="button" aria-expanded="false" aria-controls="secret-note" aria-label="Примечание 07">07</button>
+      </div>
+      <div class="secret-note" id="secret-note" hidden><span class="secret-note-label">ПРИМЕЧАНИЕ / 07</span><strong>ΗΧΟΣ</strong><p>Запись № 07.</p><audio class="secret-audio" controls preload="none"><source src="assets/audio/record_007.wav" type="audio/wav">Ваш браузер не поддерживает воспроизведение аудио.</audio><a class="audio-download" href="assets/audio/record_007.wav" download="record_007.wav">↓ Скачать запись (.wav)</a></div>
+    </section>
+    <section class="ticker"><div>ПРОСТЫЕ РЕЦЕПТЫ <b>✳</b> СЕЗОННЫЕ ПРОДУКТЫ <b>✳</b> ДОМАШНИЕ ОБЕДЫ <b>✳</b> МАЛЕНЬКИЕ ХИТРОСТИ <b>✳</b> ПРОСТЫЕ РЕЦЕПТЫ <b>✳</b></div></section>
+    <section class="section wrap" id="recipes">
+      <div class="section-heading"><div><p class="eyebrow">ЧТО ПРИГОТОВИТЬ</p><h2>Популярные рецепты</h2></div><a class="plain-link" href="#ideas">Все рецепты <span>↗</span></a></div>
+      <div class="recipe-grid">
+        <article class="recipe-card"><a class="recipe-image image-pasta" href="#recipe-pasta" aria-label="Паста с томатами"><span class="food-tag">ОБЕД</span><div class="food-plate"><i></i><i></i><i></i><b></b></div></a><div class="recipe-info"><div class="recipe-meta"><span>25 МИНУТ</span><span>ЛЕГКО</span></div><h3><a href="#recipe-pasta">Паста с томатами и базиликом</a></h3><p>Быстрый вариант для тех дней, когда хочется чего-то простого.</p></div></article>
+        <article class="recipe-card"><a class="recipe-image image-salad" href="#recipe-salad" aria-label="Салат с овощами"><span class="food-tag">САЛАТ</span><div class="salad-bowl"><i></i><i></i><i></i><i></i><b></b></div></a><div class="recipe-info"><div class="recipe-meta"><span>15 МИНУТ</span><span>ОЧЕНЬ ЛЕГКО</span></div><h3><a href="#recipe-salad">Зелёный салат с огурцом</a></h3><p>Свежие овощи, лёгкая заправка и ничего лишнего.</p></div></article>
+        <article class="recipe-card"><a class="recipe-image image-toast" href="#recipe-toast" aria-label="Тост с ягодами"><span class="food-tag">ЗАВТРАК</span><div class="toast-art"><i></i><b></b></div></a><div class="recipe-info"><div class="recipe-meta"><span>10 МИНУТ</span><span>ЛЕГКО</span></div><h3><a href="#recipe-toast">Тост с творожным сыром и ягодами</a></h3><p>Несладкий хлеб, нежная начинка и немного ягод сверху.</p></div></article>
+      </div>
+    </section>
+    <section class="quote-band" id="ideas"><div class="wrap quote-inner"><span class="quote-mark">“</span><blockquote>Не обязательно готовить сложно,<br>чтобы получилось <em>вкусно.</em></blockquote><span class="quote-caption">ЗАМЕТКА ИЗ КУХОННОГО БЛОКНОТА</span></div></section>
+    <section class="section wrap tips-section" id="tips"><div class="section-heading"><div><p class="eyebrow">НЕБОЛЬШИЕ ПОДСКАЗКИ</p><h2>Полезно знать</h2></div></div>
+      <div class="tips-grid"><article class="tip"><span class="tip-num">01</span><div><h3>Не перегружайте сковороду</h3><p>Продукты лучше обжаривать небольшими порциями — так они подрумянятся, а не будут тушиться.</p></div><span class="tip-arrow">↗</span></article>
+      <article class="tip"><span class="tip-num">02</span><div><h3>Пробуйте по ходу готовки</h3><p>Добавляйте соль и специи постепенно. Вкус проще настроить в процессе.</p></div><span class="tip-arrow">↗</span></article>
+      <article class="tip"><span class="tip-num">03</span><div><h3>Дайте тесту отдохнуть</h3><p>Короткая пауза перед раскаткой помогает сделать его более податливым.</p></div><span class="tip-arrow">↗</span></article></div>
+    </section>
+    <section class="newsletter" id="newsletter"><div class="wrap newsletter-inner"><div><p class="eyebrow">ПИСЬМО ИЗ КУХНИ</p><h2>Что-нибудь вкусное<br>раз в неделю.</h2><p>Новые рецепты и идеи без лишних сообщений.</p></div><form id="newsletter-form"><label for="email">ВАША ЭЛЕКТРОННАЯ ПОЧТА</label><div class="email-row"><input id="email" type="email" placeholder="name@example.com" required><button type="submit" aria-label="Подписаться">→</button></div><small id="newsletter-message">Никакого спама. Только рецепты.</small></form></div></section>
+  </main>
+  <footer class="site-footer wrap" id="about"><a class="logo footer-logo" href="index.html"><span class="logo-mark">вс</span><span>вкусная<br>среда</span></a><p>Небольшой сайт о домашней еде,<br>простых рецептах и сезонных продуктах.</p><span class="copyright">© 2026 ВКУСНАЯ СРЕДА</span></footer>
+</body></html>
